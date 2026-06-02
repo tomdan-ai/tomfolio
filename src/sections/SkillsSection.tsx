@@ -27,13 +27,13 @@ const SkillsSection: React.FC = () => {
           name: 'UI Development',
           icon: <Code2 size={20} />,
           description: 'Creating responsive and accessible user interfaces with modern frameworks',
-          technologies: ['React', 'Vue.js', 'TypeScript', 'HTML5', 'CSS3', 'Tailwind']
+          technologies: ['JavaScript', 'HTML5', 'CSS3', 'React', 'Vue', 'Pinia', 'Redux']
         },
         {
           name: 'State Management',
           icon: <Git size={20} />,
           description: 'Managing complex application state and data flow',
-          technologies: ['Redux', 'Pinia', 'Context API', 'Zustand']
+          technologies: ['Redux', 'Pinia', 'Context API']
         }
       ]
     },
@@ -42,52 +42,52 @@ const SkillsSection: React.FC = () => {
       icon: <Server size={24} />,
       skills: [
         {
-          name: 'Server Development',
+          name: 'Server & Database',
           icon: <Database size={20} />,
-          description: 'Building scalable server applications and REST APIs',
-          technologies: ['Node.js', 'Express', 'Ruby on Rails', 'PostgreSQL']
+          description: 'Building scalable server applications and APIs',
+          technologies: ['Node.js', 'Express.js', 'Nest.js', 'Python', 'Rust', 'PostgreSQL', 'MongoDB']
         },
         {
-          name: 'API Design',
+          name: 'Real-Time & Streaming',
           icon: <Code2 size={20} />,
-          description: 'Designing and implementing RESTful and GraphQL APIs',
-          technologies: ['REST', 'GraphQL', 'WebSocket', 'API Security']
+          description: 'Building real-time communication and streaming solutions',
+          technologies: ['WebRTC', 'AWS Kinesis', 'Redis', 'Microservices']
         }
       ]
     },
     {
-      title: 'DevOps & Tools',
+      title: 'Tools & Methods',
       icon: <Wrench size={24} />,
       skills: [
         {
-          name: 'Version Control',
+          name: 'Version Control & DevOps',
           icon: <Git size={20} />,
-          description: 'Managing code versions and collaborating with teams',
-          technologies: ['Git', 'GitHub', 'GitLab', 'CI/CD']
+          description: 'Managing code and deploying applications',
+          technologies: ['Git', 'GitHub', 'GitLab', 'Netlify', 'AWS', 'Azure', 'CI/CD']
         },
         {
-          name: 'Development Tools',
+          name: 'Development Practices',
           icon: <Code2 size={20} />,
-          description: 'Using modern development tools and environments',
-          technologies: ['Docker', 'Webpack', 'Vite', 'Jest']
+          description: 'Following industry best practices and methodologies',
+          technologies: ['OOP', 'TDD', 'Software Testing', 'Chrome Dev Tools']
         }
       ]
     },
     {
-      title: 'Soft Skills',
+      title: 'Professional Skills',
       icon: <Brain size={24} />,
       skills: [
         {
           name: 'Team Collaboration',
           icon: <Users size={20} />,
-          description: 'Working effectively in cross-functional teams',
-          technologies: ['Agile', 'Scrum', 'Code Review', 'Mentoring']
+          description: 'Working effectively in cross-functional remote teams',
+          technologies: ['Remote Pair-Programming', 'Teamwork', 'Mentoring', 'Code Reviews']
         },
         {
-          name: 'Problem Solving',
+          name: 'Leadership & Communication',
           icon: <Wrench size={20} />,
-          description: 'Analytical thinking and creative problem solving',
-          technologies: ['Architecture Design', 'Performance', 'Debugging', 'Optimization']
+          description: 'Leading teams and maintaining professional relationships',
+          technologies: ['Agile Methodologies', 'Team Leadership', 'Interpersonal Skills']
         }
       ]
     }

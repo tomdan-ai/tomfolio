@@ -16,52 +16,52 @@ interface Project {
 const ProjectsSection: React.FC = () => {
   const projects: Project[] = [
     {
-      title: 'LeaderBoard',
-      description: 'A leaderboard application that displays scores submitted by different players and allows adding new scores.',
-      image: 'https://images.pexels.com/photos/7014337/pexels-photo-7014337.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['JavaScript', 'HTML', 'CSS', 'API'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'Voysa — SUI On Campus',
+      description: 'Hackathon-winning on-chain watchdog for SUI providing instant fraud detection and pump potential scores. Designed and developed Smart Contracts with seamless backend integration.',
+      image: 'https://api.microlink.io/?url=https://voysa.vercel.app&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['SUI', 'Move', 'TypeScript', 'Smart Contracts'],
+      liveLink: 'https://voysa.vercel.app/',
+      githubLink: 'https://github.com/tomdan-ai',
     },
     {
-      title: 'Bookstore CMS',
-      description: 'A content management system for a bookstore that allows adding, removing, and tracking reading progress of books.',
-      image: 'https://images.pexels.com/photos/1370295/pexels-photo-1370295.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['React', 'Redux', 'Notion API', 'CSS'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'Avanomad — USSD Crypto',
+      description: 'Hackathon-winning USSD crypto system on Avalanche C-Chain. Dial a code, swap fiat ↔ crypto — no internet or smartphone required. Bringing crypto access to everyone.',
+      image: 'https://api.microlink.io/?url=https://avanomad.vercel.app&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['Solidity', 'AVAX C-Chain', 'Node.js', 'USSD'],
+      liveLink: 'https://avanomad.vercel.app/',
+      githubLink: 'https://github.com/tomdan-ai/avanomad',
     },
     {
-      title: 'Doctor Appointments',
-      description: 'An appointment booking system for doctors that allows users to schedule, reschedule, and cancel appointments.',
-      image: 'https://images.pexels.com/photos/7579831/pexels-photo-7579831.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['Rails', 'React', 'PostgreSQL', 'JWT'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'PropellantHR',
+      description: 'Blockchain credential minting system with user abstractions and relayer services for a gasless experience. Smart contracts for verifiable credential issuance.',
+      image: 'https://api.microlink.io/?url=https://propellanthr.com&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['Smart Contracts', 'Relayer Services', 'User Abstraction', 'Blockchain'],
+      liveLink: 'https://propellanthr.com/',
+      githubLink: 'https://github.com/tomdan-ai',
     },
     {
-      title: 'COVID-19 Reports',
-      description: 'A real-time COVID-19 statistics application that displays data from around the world with interactive visualizations.',
-      image: 'https://images.pexels.com/photos/4031867/pexels-photo-4031867.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['Vue', 'Pinia', 'COVID API', 'D3.js'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'Etegram',
+      description: 'Banking-grade payment platform with high-integrity financial ledger, real-time fraud prevention, and resilient payment architecture trusted by 2.2K+ businesses.',
+      image: 'https://api.microlink.io/?url=https://www.etegram.com&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['Node.js', 'NestJS', 'PostgreSQL', 'Redis'],
+      liveLink: 'https://www.etegram.com/',
+      githubLink: 'https://github.com/tomdan-ai',
     },
     {
-      title: 'Budget App',
-      description: 'A budget tracking application that helps users manage expenses and track spending across different categories.',
-      image: 'https://images.pexels.com/photos/4386158/pexels-photo-4386158.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['Rails API', 'PostgreSQL', 'Devise', 'Bootstrap'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'Faschcom',
+      description: 'Complete digital ecosystem — enterprise tech solutions, marketplace, and talent network. Built as CTO leading multiple teams to launch with 15K+ active users.',
+      image: 'https://api.microlink.io/?url=https://faschcom.com&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['Next.js', 'Node.js', 'Microservices', 'API Integration'],
+      liveLink: 'https://faschcom.com/',
+      githubLink: 'https://github.com/tomdan-ai',
     },
     {
-      title: 'Blockchain Explorer',
-      description: 'A blockchain explorer that allows users to browse transactions, blocks, and wallet information on the SUI network.',
-      image: 'https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-      technologies: ['React', 'TypeScript', 'SUI SDK', 'Tailwind CSS'],
-      liveLink: '#',
-      githubLink: '#',
+      title: 'Vosyn',
+      description: 'AI-powered streaming platform. Designed and developed robust APIs for integration with third-party streaming platforms, collaborating with ML/AI teams.',
+      image: 'https://api.microlink.io/?url=https://vosyn.ai&screenshot=true&meta=false&embed=screenshot.url',
+      technologies: ['Node.js', 'Python', 'REST APIs', 'AWS'],
+      liveLink: 'https://vosyn.ai/',
+      githubLink: 'https://github.com/tomdan-ai',
     },
   ];
 
@@ -143,7 +143,7 @@ const ProjectsSection: React.FC = () => {
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
-              className="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg group"
+              className="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-700 group"
               variants={cardVariants}
               custom={index}
               whileHover="hover"
@@ -151,29 +151,31 @@ const ProjectsSection: React.FC = () => {
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
             >
-              <div className="h-48 overflow-hidden relative">
+              <div className="h-52 overflow-hidden relative">
                 <motion.img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                   variants={imageVariants}
+                  loading="lazy"
                 />
                 <motion.div 
-                  className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-start p-4"
+                  className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end justify-between p-4"
                   variants={overlayVariants}
                 >
-                  <div className="flex gap-4">
+                  <div className="flex gap-3">
                     {project.liveLink && (
                       <motion.a
                         href={project.liveLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-2 rounded-full bg-white/20 text-white backdrop-blur-sm"
+                        className="px-3 py-1.5 rounded-full bg-white/20 text-white backdrop-blur-sm text-sm font-medium flex items-center gap-1.5"
                         aria-label="View Live"
-                        whileHover={{ scale: 1.2, backgroundColor: "rgba(255, 255, 255, 0.4)" }}
+                        whileHover={{ scale: 1.1, backgroundColor: "rgba(255, 255, 255, 0.4)" }}
                         whileTap={{ scale: 0.9 }}
                       >
-                        <ExternalLink size={18} />
+                        <ExternalLink size={14} />
+                        Live
                       </motion.a>
                     )}
                     {project.githubLink && (
@@ -181,12 +183,13 @@ const ProjectsSection: React.FC = () => {
                         href={project.githubLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-2 rounded-full bg-white/20 text-white backdrop-blur-sm"
+                        className="px-3 py-1.5 rounded-full bg-white/20 text-white backdrop-blur-sm text-sm font-medium flex items-center gap-1.5"
                         aria-label="View Source"
-                        whileHover={{ scale: 1.2, backgroundColor: "rgba(255, 255, 255, 0.4)" }}
+                        whileHover={{ scale: 1.1, backgroundColor: "rgba(255, 255, 255, 0.4)" }}
                         whileTap={{ scale: 0.9 }}
                       >
-                        <Github size={18} />
+                        <Github size={14} />
+                        Code
                       </motion.a>
                     )}
                   </div>
@@ -194,17 +197,17 @@ const ProjectsSection: React.FC = () => {
               </div>
               
               <div className="p-6">
-                <h3 className="font-bold text-xl text-gray-900 dark:text-white mb-2">
+                <h3 className="font-bold text-xl text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                   {project.title}
                 </h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4 line-clamp-3">
+                <p className="text-gray-600 dark:text-gray-400 mb-4 text-sm leading-relaxed line-clamp-3">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {project.technologies.map((tech, idx) => (
                     <motion.span
                       key={`${project.title}-${tech}`}
-                      className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300"
+                      className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 border border-blue-100 dark:border-blue-800"
                       variants={techBadgeVariants}
                       custom={idx}
                       whileHover={{ 

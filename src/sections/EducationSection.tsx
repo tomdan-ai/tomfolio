@@ -15,15 +15,15 @@ const EducationSection: React.FC = () => {
   const educations: Education[] = [
     {
       institution: 'Microverse',
-      degree: 'Full Stack Web Development Program',
-      period: '2020 - 2021',
-      description: 'Completed rigorous training in full stack web development with focus on JavaScript, React, Ruby on Rails and remote pair programming.',
+      degree: 'Remote Full Stack Web Development Program, Full-Time',
+      period: 'Feb 2023 - Mar 2024',
+      description: 'Spent 1300+ hours mastering algorithms, data structures, and full-stack development while simultaneously developing projects with Ruby, Rails, JavaScript, React, and Redux. Developed skills in remote pair programming using GitHub, industry-standard git-flow, and daily standups to communicate and collaborate with international remote developers.',
     },
     {
       institution: 'University of Uyo',
-      degree: 'Bachelor of Science, Computer Science',
-      period: '2014 - 2018',
-      description: 'Graduated with honors. Specialized in software engineering with a focus on algorithms and data structures.',
+      degree: 'B.Eng in Computer Engineering',
+      period: 'Sep 2022 - Present',
+      description: 'Pursuing a Bachelor of Engineering degree in Computer Engineering with focus on software systems and hardware integration.',
     },
   ];
 

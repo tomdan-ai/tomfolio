@@ -42,15 +42,16 @@ const AboutSection: React.FC = () => {
             </h3>
             
             <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-              I am a passionate full stack web developer with experience building scalable web applications 
-              using modern technologies. With a background in both frontend and backend development, 
-              I specialize in creating responsive, user-friendly interfaces that deliver exceptional user experiences.
+              As a Full Stack Web Developer with experience in JavaScript, Ruby on Rails and Python, I have a 
+              track record of writing clean code and building user-friendly websites. My passion for open-source 
+              projects and remote work, including pair programming and team leadership, has contributed to my 
+              proficiency in various programming languages, frameworks, and technologies.
             </p>
             
             <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-              I'm proficient in JavaScript, TypeScript, React, Node.js, and various database technologies. 
-              I enjoy tackling complex problems and continuously learning new technologies to stay at the 
-              forefront of web development.
+              My adaptability to new technologies is reflected in my ability to quickly learn and implement them. 
+              I've worked across blockchain development, real-time communication systems, financial ledger 
+              architecture, and full-stack web applications — always focused on clean, scalable solutions.
             </p>
             
             <div className="flex flex-wrap gap-4 mb-8">
