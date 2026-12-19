@@ -7,11 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "screenshot:github": "node --env-file=.env.local screenshot-github.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.0.8",
     "lucide-react": "^0.344.0",
+    "microlink.io": "^1.11.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.22.3"
