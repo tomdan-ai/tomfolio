@@ -18,7 +18,7 @@ const ExperienceSection: React.FC = () => {
   
   const experiences: Experience[] = [
     {
-      company: 'Etegram',
+      company: 'Etegram AI',
       position: 'Backend Developer',
       period: 'Nov 2025',
       description: 'Architected banking-grade financial systems with real-time fraud prevention.',
@@ -28,18 +28,7 @@ const ExperienceSection: React.FC = () => {
         'Developed Resilient Payment Architecture',
       ],
     },
-    {
-      company: 'Faschcom',
-      position: 'Full Stack Developer (CTO)',
-      period: 'Aug 2024 - Jan 2026',
-      description: 'Led development teams and built robust trading platform integrations.',
-      highlights: [
-        'Designed and developed robust APIs for integration with third-party trading platforms',
-        'Collaborated with multiple teams to launch robust products',
-        'Analysed and troubleshot integration issues, ensuring seamless connectivity',
-        'Contributed to the success of the team through leadership',
-      ],
-    },
+
     {
       company: 'Vosyn',
       position: 'Backend Developer (Intern)',
