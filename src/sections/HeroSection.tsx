@@ -194,7 +194,7 @@ const HeroSection: React.FC = () => {
               <GitHub size={24} />
             </motion.a>
             <motion.a
-              href="https://linkedin.com/in/tomudoh"
+              href="https://linkedin.com/in/tomdanieludoh"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
