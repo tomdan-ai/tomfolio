@@ -95,7 +95,7 @@ const ContactSection: React.FC = () => {
                     </a>
                     <span className="text-gray-500">•</span>
                     <a 
-                      href="https://linkedin.com/in/tomudoh" 
+                      href="https://linkedin.com/in/tomdanieludoh"
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
