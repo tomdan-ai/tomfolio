@@ -16,51 +16,91 @@ interface Project {
 const ProjectsSection: React.FC = () => {
   const projects: Project[] = [
     {
-      title: 'Voysa — SUI On Campus',
-      description: 'Hackathon-winning on-chain watchdog for SUI providing instant fraud detection and pump potential scores. Designed and developed Smart Contracts with seamless backend integration.',
-      image: 'https://api.microlink.io/?url=https://voysa.vercel.app&screenshot=true&meta=false&embed=screenshot.url',
-      technologies: ['SUI', 'Move', 'TypeScript', 'Smart Contracts'],
-      liveLink: 'https://voysa.vercel.app/',
+      title: 'Renboot',
+      description: 'A distributed hosting platform that schedules workloads across owner-operated machines, with health checks and failover for unreliable nodes.',
+      image: 'https://renboot.com/favicon.ico',
+      technologies: ['Distributed Systems', 'Scheduling', 'Failover'],
+      liveLink: 'https://renboot.com/',
       githubLink: 'https://github.com/tomdan-ai',
     },
     {
       title: 'Avanomad — USSD Crypto',
       description: 'Hackathon-winning USSD crypto system on Avalanche C-Chain. Dial a code, swap fiat ↔ crypto — no internet or smartphone required. Bringing crypto access to everyone.',
-      image: 'https://api.microlink.io/?url=https://avanomad.vercel.app&screenshot=true&meta=false&embed=screenshot.url',
+      image: 'https://avanomad.vercel.app/favicon.ico',
       technologies: ['Solidity', 'AVAX C-Chain', 'Node.js', 'USSD'],
       liveLink: 'https://avanomad.vercel.app/',
       githubLink: 'https://github.com/tomdan-ai/avanomad',
     },
     {
-      title: 'PropellantHR',
-      description: 'Blockchain credential minting system with user abstractions and relayer services for a gasless experience. Smart contracts for verifiable credential issuance.',
-      image: 'https://api.microlink.io/?url=https://propellanthr.com&screenshot=true&meta=false&embed=screenshot.url',
-      technologies: ['Smart Contracts', 'Relayer Services', 'User Abstraction', 'Blockchain'],
-      liveLink: 'https://propellanthr.com/',
+      title: 'Atidam Pharmaceuticals',
+      description: 'Built and maintained the web platform for a wholesale pharmaceutical distribution operation, spanning backend services and the frontend used day to day.',
+      image: 'https://atidampharmaceuticals.com/favicon.ico',
+      technologies: ['Full-Stack Development', 'Web Platform', 'Pharmaceuticals'],
+      liveLink: 'https://atidampharmaceuticals.com/',
       githubLink: 'https://github.com/tomdan-ai',
     },
     {
       title: 'Etegram',
-      description: 'Banking-grade payment platform with high-integrity financial ledger, real-time fraud prevention, and resilient payment architecture trusted by 2.2K+ businesses.',
-      image: 'https://api.microlink.io/?url=https://www.etegram.com&screenshot=true&meta=false&embed=screenshot.url',
+      description: 'Banking-grade transaction engine with a high-integrity financial ledger, real-time fraud prevention, and resilient payment architecture.',
+      image: 'https://www.etegram.com/favicon.ico',
       technologies: ['Node.js', 'NestJS', 'PostgreSQL', 'Redis'],
       liveLink: 'https://www.etegram.com/',
       githubLink: 'https://github.com/tomdan-ai',
     },
     {
-      title: 'Faschcom',
-      description: 'Complete digital ecosystem — enterprise tech solutions, marketplace, and talent network. Built as CTO leading multiple teams to launch with 15K+ active users.',
-      image: 'https://api.microlink.io/?url=https://faschcom.com&screenshot=true&meta=false&embed=screenshot.url',
-      technologies: ['Next.js', 'Node.js', 'Microservices', 'API Integration'],
-      liveLink: 'https://faschcom.com/',
+      title: 'Juubix',
+      description: 'Built real-time communication services in Node.js and NestJS within a microservices architecture, alongside frontend features in Next.js.',
+      image: 'https://juubix.com/favicon.ico',
+      technologies: ['Next.js', 'Node.js', 'NestJS', 'Microservices'],
+      liveLink: 'https://juubix.com/',
       githubLink: 'https://github.com/tomdan-ai',
     },
     {
       title: 'Vosyn',
       description: 'AI-powered streaming platform. Designed and developed robust APIs for integration with third-party streaming platforms, collaborating with ML/AI teams.',
-      image: 'https://api.microlink.io/?url=https://vosyn.ai&screenshot=true&meta=false&embed=screenshot.url',
+      image: 'https://vosyn.ai/favicon.ico',
       technologies: ['Node.js', 'Python', 'REST APIs', 'AWS'],
       liveLink: 'https://vosyn.ai/',
+      githubLink: 'https://github.com/tomdan-ai',
+    },
+    {
+      title: 'GramVoice',
+      description: 'VoIP and cloud telephony platform with Asterisk call routing, Nigerian number provisioning, and a browser softphone over WebRTC.',
+      image: 'https://gramvoice.com/favicon.ico',
+      technologies: ['Node.js', 'Asterisk ARI', 'SIP', 'WebRTC'],
+      liveLink: 'https://gramvoice.com/',
+      githubLink: 'https://github.com/tomdan-ai',
+    },
+    {
+      title: 'Instant TF',
+      description: 'Consumer fintech platform with wallet transfers on a double-entry ledger, payment integrations, and idempotent transaction handling.',
+      image: 'https://instanttf.com/favicon.ico',
+      technologies: ['Fintech', 'Payments', 'Ledger', 'Webhooks'],
+      liveLink: 'https://instanttf.com/',
+      githubLink: 'https://github.com/tomdan-ai',
+    },
+    {
+      title: 'Yfeey',
+      description: 'Project website and product preview.',
+      image: 'https://yfeey.com/favicon.ico',
+      technologies: ['Web'],
+      liveLink: 'https://yfeey.com/',
+      githubLink: 'https://github.com/tomdan-ai',
+    },
+    {
+      title: 'Synapse Tech Studio',
+      description: 'Training in vibe coding, prompt engineering, and AI automations for non-technical professionals.',
+      image: 'https://synapsetechstudio.com/favicon.ico',
+      technologies: ['AI', 'Prompt Engineering', 'Vibe Coding'],
+      liveLink: 'https://synapsetechstudio.com/',
+      githubLink: 'https://github.com/tomdan-ai',
+    },
+    {
+      title: 'Ndloo',
+      description: 'Project website and product preview.',
+      image: 'https://ndloo.com/favicon.ico',
+      technologies: ['Web'],
+      liveLink: 'https://ndloo.com/',
       githubLink: 'https://github.com/tomdan-ai',
     },
   ];
@@ -151,13 +191,26 @@ const ProjectsSection: React.FC = () => {
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
             >
-              <div className="h-52 overflow-hidden relative">
+              <div className="h-52 overflow-hidden relative flex items-center justify-center bg-gradient-to-br from-slate-800 via-blue-950 to-indigo-950">
+                <span aria-hidden="true" className="absolute text-6xl font-bold tracking-wider text-white/20">
+                  {project.title
+                    .split(/[\s—-]+/)
+                    .filter(Boolean)
+                    .slice(0, 2)
+                    .map((word) => word[0])
+                    .join('')
+                    .toUpperCase()}
+                </span>
                 <motion.img
                   src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover object-top"
+                  alt=""
+                  aria-hidden="true"
+                  className="relative h-20 w-20 rounded-2xl bg-white p-3 object-contain shadow-xl"
                   variants={imageVariants}
                   loading="lazy"
+                  onError={(event) => {
+                    event.currentTarget.style.display = 'none';
+                  }}
                 />
                 <motion.div 
                   className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end justify-between p-4"
